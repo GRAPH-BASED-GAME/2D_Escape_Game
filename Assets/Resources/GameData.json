@@ -1,0 +1,39 @@
+{
+  "dialogues": [
+    {
+      "characterName": "Karakter",
+      "sentences": [
+        "Eyvah! Sınava çalışırken uyuya kalmışım...",
+        "Bu sorular da ne böyle? Çizge kuramı mı?"
+      ]
+    }
+  ],
+  "fakeExamQuestions": [
+    {
+      "questionText": "5 düğümlü tam çizgede (complete graph) kaç adet ayrıt bulunur?",
+      "options": ["5", "10", "15", "20"],
+      "correctOptionIndex": 1,
+      "feedbackText": "'n' düğümlü tam çizgede n(n-1)/2 adet ayrıt (edge) bulunur. 5*4/2 = 10"
+    },
+    {
+      "questionText": "7 düğümlü bir ağacın (tree) kaç ayrıtı vardır?",
+      "options": ["6", "7", "8", "14"],
+      "correctOptionIndex": 0,
+      "feedbackText": "'n' düğümlü bir ağacın her zaman n-1 adet ayrıtı vardır."
+    }
+  ],
+  "realExamQuestions": [
+    {
+      "questionText": "6 düğümlü tam çizgede (complete graph) kaç adet ayrıt bulunur?",
+      "options": ["10", "12", "15", "18"],
+      "correctOptionIndex": 2,
+      "feedbackText": "'n' düğümlü tam çizgede n(n-1)/2 adet ayrıt bulunur. 6*5/2 = 15"
+    },
+    {
+      "questionText": "9 düğümlü bir ağacın (tree) kaç ayrıtı vardır?",
+      "options": ["7", "8", "9", "10"],
+      "correctOptionIndex": 1,
+      "feedbackText": "'n' düğümlü bir ağacın her zaman n-1 adet ayrıtı vardır."
+    }
+  ]
+}
